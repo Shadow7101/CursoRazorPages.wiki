@@ -109,7 +109,7 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 
 Referenciando os projetos:
 
-> Em qualquer arquitetura evoluida uma aplicação é separada em camadas determinadas, na arquitetura DDD uma máxima é persistente, todas as camadas ***referenciam*** a camada de domínio e a camada de dominio não ***referencia*** ninguem.
+> Em qualquer arquitetura evoluida uma aplicação é separada em camadas determinadas, na arquitetura DDD uma máxima é persistente, todas as camadas ***referenciam*** a camada de domínio e a camada de dominio não ***referencia*** ninguém.
 
  As referências devem ser criadas da seguinte forma:
  
@@ -122,14 +122,27 @@ Referenciando os projetos:
 
 - Se você esta usando ***Visual Studio Code*** criei um script [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Criando-Refer%C3%AAncia-entre-projetos)] para acrescentar as referências nos projetos conforme a tabela.
 - Após adicionar as referências corrija a referencia no arquivo ***Startup.cs*** removendo ***Taste.Web.Data*** e adicionando a referência para ***Taste.DataAccess***.  
-- Em seguida corrija a referência no arquivo ***\Taste.Web\Pages\_ViewImports.cshtml*** removendo ***Taste.Web.Data*** e adicionando a referência para ***Taste.DataAccess***.  
+- Em seguida corrija a referência no arquivo ***\Taste.Web\Pages\\_ViewImports.cshtml*** removendo ***Taste.Web.Data*** e adicionando a referência para ***Taste.DataAccess***.  
 
-### Passo 7 
+### Parte 7
 
 Ajuste do CSS do front-end.
 
-9)  Acesse o site [Bootswatch](https://bootswatch.com) e escolha um tema, e faça o downlaod de `bootstrap.css` desse tema.
-17) Acrescentando os seguintes plugins ao projeto:
+- Altere o arquivo **site.css** para que fique como o neste [link](https://github.com/Shadow7101/CursoRazorPages/wiki/site.css).
+- Acesse o site [Bootswatch](https://bootswatch.com) e escolha o tema **Flat and modern**, faça downlaod do arquivo `bootstrap.css` desse tema, salve na pasta **Taste.Web\wwwroot\css** e substitua o link para este arquivo na página ***Taste.Web\Pages\Shared\\_Layout.cshtml***.
+- Ainda no mesmo arquivo, na tag ```<header>```, a primeira depois de ```<body>``` subistitua a classe **bg-white** por **bg-primary**.
+- No link com a classe **navbar-brand** acrescente a classe **text-white**. 
+- Nos links de *Home* e *Privacy* subistitua a classe **text-dark** por **text-white**.
+- No ```<footer>``` subistitua a classe **text-muted** pelas classes **text-white bg-primary**.
+- No arquivo **Taste.Web/Pages/Shared/_LoginPartial.cshtml** subistitua as classes dos links ```Login``` e ```Register``` de **text-white** para **text-dark**.
+
+[[Aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/_Layoutout.cshtml-e-_LoginPartial.cshtml)] você encontra como o código de **_Layoutout.cshtml** e **_LoginPartial.cshtml** devem ter ficado.
+
+### Parte 8
+
+Acrescentando os seguintes plugins ao projeto.
+
+Os seguintes plugins vão ser utilizados pelo projeto:
 - [jqueryui.com](https://jqueryui.com/).
 - [datatables.net](http://datatables.net/).
 - [fontawesome.com](https://fontawesome.com/).
@@ -162,13 +175,27 @@ Acrescemte o seguintes `links` JS no rodapé do arquivo **_Layout.cshtml**
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-timepicker/1.10.0/jquery.timepicker.js"></script>  
 ```
 
-18. Altere o arquivo **site.css** para que fique como o neste [link](https://github.com/Shadow7101/CursoRazorPages/wiki/site.css-(Cap%C3%ADtulo-3)).
+### Parte 8
 
-19. Va no site do [Professor](https://bhrugen.com/) e baixe os recursos necessários.
+Atualizando banco de dados:
 
-> Os passos acima cobrem do capítulo 1 ao 3
-> o próximo cápitlo ser Repositório
-> 03/03/2020
+- No arquivo ```Taste.Web\appsettings.json``` altere a string de conexão para que fique da seguinte forma:
+
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(local);Database=Taste.Web-53bc9b9d;Trusted_Connection=True;MultipleActiveResultSets=true"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Information"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
 
 
 ### Capítulo 4
