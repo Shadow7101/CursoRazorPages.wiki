@@ -19,6 +19,9 @@ MD 03-Infrastructure
 CD 03-Infrastructure
 dotnet new classlib -o Taste.DataAccess
 CD ..
+del .\02-Business\Taste.Application\Class1.cs
+del .\02-Business\Taste.Domain\Class1.cs
+del .\03-Infrastructure\Taste.DataAccess\Class1.cs
 dotnet sln add .\01-FrontEnd\Taste.Web\Taste.Web.csproj
 dotnet sln add .\02-Business\Taste.Application\Taste.Application.csproj
 dotnet sln add .\02-Business\Taste.Domain\Taste.Domain.csproj
