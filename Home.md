@@ -196,7 +196,8 @@ Atualizando banco de dados:
   "AllowedHosts": "*"
 }
 ```
-
+- Se você esta usando **Visual Studio Code**, continue aqui.
+- Se você esta usando **Visual Studio**, continue aqui.
 
 ### Capítulo 4
 > 04/03/2020
