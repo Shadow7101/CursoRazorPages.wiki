@@ -1,4 +1,5 @@
-### Adicionando referências aos módulos do projeto
+### Adicionando referências as bibliotecas do projeto
+
 Se você esta usando ***Visual Studio Code***, deixe o terminal apontando para a pasta **Taste**, copie os comandos abaixo e cole no ***Terminal*** e o as referências serão acrescentadas automáticamente.
 
 ```PowerShell
