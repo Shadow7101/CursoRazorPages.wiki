@@ -24,6 +24,7 @@ dotnet sln add .\02-Business\Taste.Application\Taste.Application.csproj
 dotnet sln add .\02-Business\Taste.Domain\Taste.Domain.csproj
 dotnet sln add .\03-Infrastructure\Taste.DataAccess\Taste.DataAccess.csproj
 dotnet build
+start-process -FilePath 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe' -ArgumentList 'https://localhost:5001'
 dotnet run --project .\01-FrontEnd\Taste.Web\Taste.Web.csproj
 cls
 ```
