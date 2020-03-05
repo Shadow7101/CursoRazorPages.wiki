@@ -3,6 +3,8 @@ Se você esta usando ***Visual Studio Code***, deixe o terminal apontando para a
 
 ```PowerShell
 cd .\01-FrontEnd\Taste.Web\
+dotnet remove package Microsoft.EntityFrameworkCore.Sqlite
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 dotnet add package Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation
 dotnet add package Stripe.net
 cd ..\..
@@ -14,4 +16,9 @@ cd .\03-Infrastructure\Taste.DataAccess\
 dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 dotnet add package Microsoft.AspNetCore.MVC
+cd ..\..
+del .\01-FrontEnd\Taste.Web\data\Migrations\*.cs
+rd .\01-FrontEnd\Taste.Web\data\Migrations\
+del .\01-FrontEnd\Taste.Web\Data\ApplicationDbContext.cs
+rd .\01-FrontEnd\Taste.Web\Data
 ```
