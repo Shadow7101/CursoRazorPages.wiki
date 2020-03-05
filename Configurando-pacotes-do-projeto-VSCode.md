@@ -22,4 +22,5 @@ rd .\01-FrontEnd\Taste.Web\data\Migrations\
 del .\01-FrontEnd\Taste.Web\Data\ApplicationDbContext.cs
 rd .\01-FrontEnd\Taste.Web\Data
 del .\01-FrontEnd\Taste.Web\app.db
+cd
 ```
