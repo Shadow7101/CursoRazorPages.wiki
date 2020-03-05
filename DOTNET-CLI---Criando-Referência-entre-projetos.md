@@ -13,6 +13,7 @@ dotnet add reference ..\..\02-Business\Taste.Domain\Taste.Domain.csproj
 dotnet add reference ..\..\03-Infrastructure\Taste.DataAccess\Taste.DataAccess.csproj
 cd  ..\..
 cd .\03-Infrastructure\Taste.DataAccess\
+dotnet add reference ..\..\02-Business\Taste.Domain\Taste.Domain.csproj
 cd  ..\..
 cd
 ```
