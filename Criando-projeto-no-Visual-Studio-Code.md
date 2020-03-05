@@ -1,0 +1,29 @@
+### Criando projeto no Visual Studio Code
+Se você esta usando ###Visual Studio Code### copie os comandos abaixo e cole no ###Terminal### e o projeto será criado automáticamente, como nos antigos arquivos bat.
+
+
+```PowerShell
+MD Taste
+CD Taste
+dotnet new sln --name Taste
+MD 01-FrontEnd
+CD 01-FrontEnd
+dotnet new webapp -o Taste.Web --auth Individual
+CD ..
+MD 02-Business
+CD 02-Business
+dotnet new classlib -o Taste.Domain
+dotnet new classlib -o Taste.Application
+CD ..
+MD 03-Infrastructure
+CD 03-Infrastructure
+dotnet new classlib -o Taste.DataAccess
+CD ..
+dotnet sln add .\01-FrontEnd\Taste.Web\Taste.Web.csproj
+dotnet sln add .\02-Business\Taste.Application\Taste.Application.csproj
+dotnet sln add .\02-Business\Taste.Domain\Taste.Domain.csproj
+dotnet sln add .\03-Infrastructure\Taste.DataAccess\Taste.DataAccess.csproj
+dotnet build
+dotnet run --project .\01-FrontEnd\Taste.Web\Taste.Web.csproj
+cls
+```
