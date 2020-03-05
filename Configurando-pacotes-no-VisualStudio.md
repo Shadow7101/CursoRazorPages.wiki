@@ -3,10 +3,10 @@
 
 No ***Package Manage Console*** selecione o projeto **Taste.Web** e execute os seguintes comandos: 
 ```powershell
- uninstall-package Microsoft.EntityFrameworkCore.Sqlite
- install-package Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation
- install-package Microsoft.EntityFrameworkCore.SqlServer
- install-package Stripe.net
+uninstall-package Microsoft.EntityFrameworkCore.Sqlite
+install-package Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation
+install-package Microsoft.EntityFrameworkCore.SqlServer
+install-package Stripe.net
 install-package Newtonsoft.Json
 ```
 * Exclua a pasta **Data** do projeto **Taste.Web**.
