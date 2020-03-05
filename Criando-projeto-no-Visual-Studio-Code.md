@@ -1,5 +1,5 @@
 ### Criando projeto no Visual Studio Code
-Se você esta usando ###Visual Studio Code### copie os comandos abaixo e cole no ###Terminal### e o projeto será criado automáticamente, como nos antigos arquivos bat.
+Se você esta usando ***Visual Studio Code*** copie os comandos abaixo e cole no ***Terminal*** e o projeto será criado automáticamente, como nos antigos arquivos bat.
 
 
 ```PowerShell
