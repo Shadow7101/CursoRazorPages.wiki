@@ -202,7 +202,7 @@ Atualizando banco de dados:
 
 ### Parte 10
 
-Criando a classe/tabela:
+Criando a classe/tabela **Category**:
 
 ### Capítulo 4
 > 04/03/2020
