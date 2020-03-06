@@ -17,6 +17,7 @@ cd .\03-Infrastructure\Taste.DataAccess\
 dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 dotnet add package Microsoft.AspNetCore.MVC
+dotnet add package Microsoft.EntityFrameworkCore.Design
 cd ..\..
 del .\01-FrontEnd\Taste.Web\data\Migrations\*.cs
 rd .\01-FrontEnd\Taste.Web\data\Migrations\
