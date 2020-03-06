@@ -196,7 +196,7 @@ Atualizando banco de dados:
   "AllowedHosts": "*"
 }
 ```
-- Se você esta usando **Visual Studio Code**, continue aqui.
+- Se você esta usando **Visual Studio Code**, continue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS-Code)].
 - Se você esta usando **Visual Studio**, continue aqui.
 
 ### Capítulo 4
