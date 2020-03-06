@@ -176,7 +176,7 @@ Acrescemte o seguintes `links` JS no rodapé do arquivo **_Layout.cshtml**
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-timepicker/1.10.0/jquery.timepicker.js"></script>  
 ```
 
-### Parte 8
+### Parte 9
 
 Atualizando banco de dados:
 
@@ -199,6 +199,10 @@ Atualizando banco de dados:
 ```
 - Se você esta usando **Visual Studio Code**, continue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS-Code)].
 - Se você esta usando **Visual Studio**, continue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS)].
+
+### Parte 10
+
+Criando a classe/tabela:
 
 ### Capítulo 4
 > 04/03/2020
