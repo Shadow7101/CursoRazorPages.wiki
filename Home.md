@@ -198,7 +198,7 @@ Atualizando banco de dados:
 }
 ```
 - Se você esta usando **Visual Studio Code**, continue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS-Code)].
-- Se você esta usando **Visual Studio**, continue aqui.
+- Se você esta usando **Visual Studio**, continue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS)].
 
 ### Capítulo 4
 > 04/03/2020
