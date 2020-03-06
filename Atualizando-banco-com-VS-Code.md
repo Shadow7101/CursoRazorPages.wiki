@@ -28,3 +28,7 @@ dotnet ef migrations add Passo1 --startup-project ..\..\01-FrontEnd\Taste.Web\Ta
 ```PowerShell
 dotnet ef database update --startup-project ..\..\01-FrontEnd\Taste.Web\Taste.Web.csproj
 ```
+
+* Veja como ficou o banco de dados:
+
+![Banco de dados](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/database-update.PNG)
