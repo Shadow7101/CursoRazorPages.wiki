@@ -14,3 +14,6 @@ add-migration Passo1
 ```PowerShell
 update-database
 ```
+* Veja abaixo como ficou o banco gerado:
+
+![database](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/database-update.PNG)
