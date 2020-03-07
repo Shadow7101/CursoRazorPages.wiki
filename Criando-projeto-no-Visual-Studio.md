@@ -1,0 +1,7 @@
+### Criando projeto no Visual Studio
+
+Se você esta usando ***Visual Studio*** execute esse passo a passo para criar nosso projeto.
+
+1. No VisualStudio escola a opção **Blank Solution** (```Solução em Branco```): 
+
+![Solução em branco](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/01-Blank_Solution.png)
