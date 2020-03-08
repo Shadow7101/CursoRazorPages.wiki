@@ -138,6 +138,8 @@ Ajuste do CSS do front-end.
 - No arquivo **Taste.Web/Pages/Shared/_LoginPartial.cshtml** subistitua as classes dos links ```Login``` e ```Register``` de **text-white** para **text-dark**.
 
 [[Aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/_Layoutout.cshtml-e-_LoginPartial.cshtml)] você encontra como o código de **_Layoutout.cshtml** e **_LoginPartial.cshtml** devem ter ficado.
+- Execute seu projeto, veja aqui o procedimento para o **Visual Studio Code**.
+- Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
 
 ### Parte 8
 
