@@ -138,8 +138,11 @@ Ajuste do CSS do front-end.
 - No arquivo **Taste.Web/Pages/Shared/_LoginPartial.cshtml** subistitua as classes dos links ```Login``` e ```Register``` de **text-white** para **text-dark**.
 
 [[Aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/_Layoutout.cshtml-e-_LoginPartial.cshtml)] você encontra como o código de **_Layoutout.cshtml** e **_LoginPartial.cshtml** devem ter ficado.
-- Execute seu projeto, veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Execute-seu-projeto-no-VSCODE)] o procedimento para o **Visual Studio Code**.
-- Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
+
+- Execute o projeto e veja se esta tudo como esperado.
+
+> Execute seu projeto, veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Execute-seu-projeto-no-VSCODE)] o procedimento para o **Visual Studio Code**.
+> Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
 
 ### Parte 8
 
@@ -523,14 +526,40 @@ using Taste.DataAccess.Repository;
 services.AddScoped<IUnitOfWork, UnitOfWork>();
 ```
 
-### Parte 14  **Taste.Web** localize o arquivo **_Layout.cshtml**, e altere a linha que aponta para a página de privacidade, antes da alteração, ela deve ser assim:
+### Parte 14 
+
+Criando a área de **Category** no projeto:
+
+1. Dentro do projeto **Taste.Web**, dentro da pasta **Pages** crie uma nova pasta chamada **Settings**.
+2. Dentro da pasta **Settings** crie uma nova pasta chamada **Category**.
+
+3. Dentro da pasta **Category** crie uma nova ```Razor Page``` chamada **Index.cshtml**, se estiver usando o **Visual Studio Code** veja aqui como criar essa ```Razor Page```.
+
+4.localize o arquivo **_Layout.cshtml**, e altere a linha que aponta para a página de privacidade:
+
+> Antes da alteração, ela deve ser assim:
 
 ```html
-               <li class="nav-item">
-                            <a class="nav-link text-white" asp-area="" asp-page="/Privacy">Privacy</a>
-                        </li>
+<li class="nav-item">
+    <a class="nav-link text-white" asp-area="" asp-page="/Privacy">Privacy</a>
+</li>
 ``` 
 
-Criando menu dropdown
+> Depois da alteração deve ficar da seguinte forma:
 
-1. Dentro do projeto 
+```html
+<li class="nav-item dropdown">
+    <a href="" class="nav-link text-white dropdown-toggle" href="#" data-toggle="dropdown">
+        Settings
+    </a>
+    <div class="dropdown-menu">
+        <a class="dropdown-item text-white" asp-page="/Settings/Category/Index">
+            Category
+        </a>
+    </div>
+</li>
+``` 
+5. Execute o projeto e veja se esta tudo como esperado.
+
+> Execute seu projeto, veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Execute-seu-projeto-no-VSCODE)] o procedimento para o **Visual Studio Code**.
+> Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
