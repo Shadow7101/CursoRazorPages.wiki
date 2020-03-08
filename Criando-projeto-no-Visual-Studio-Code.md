@@ -34,4 +34,4 @@ cls
 
 > O resultado esperado é o seguinte:
 
-![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/16-Solution.png)
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/16-Solution-a.png)
