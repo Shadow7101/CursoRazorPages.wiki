@@ -535,7 +535,7 @@ Criando a área de **Category** no projeto:
 
 3. Dentro da pasta **Category** crie uma nova ```Razor Page``` chamada **Index.cshtml**:
 - Se estiver usando o **Visual Studio Code** veja aqui como criar essa ```Razor Page```.
-- Se estiver usando o **Visual Studio** veja aqui como criar essa ```Razor Page```.
+- Se estiver usando o **Visual Studio** veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Criando-uma-Razor-Page-no-Visual-Studio)] como criar essa ```Razor Page```.
 
 4. Localize o arquivo **_Layout.cshtml**, e altere a linha que aponta para a página de privacidade:
 
