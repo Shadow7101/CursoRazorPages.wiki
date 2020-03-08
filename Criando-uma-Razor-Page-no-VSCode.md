@@ -2,7 +2,7 @@
 
 Para criar uma razor page, devemos criar o arquivo ```CSHTML``` que representa a interface da página e o arquivo ```ViewModel``` que representa a lógica de servidor da página, como no WebForm era o ```CodeBehind```.
 
-> O procedimento consiste em selecionar a pasta onde a página será criada e criar seus dois arquivos, neste exemplo será dentro da pasta ```Category```, criada dentro da pasta ```Settings```, dentro do projeto ***Taste.Web***.
+> O procedimento consiste em selecionar a pasta onde a página será criada e criar seus dois arquivos, neste exemplo será dentro da pasta ```Category```, criada dentro da pasta ```Settings```, que por sua vez foi criada dentro de ```Pages`` no projeto ***Taste.Web***.
 
 1. Selecione a pasta onde deseja criar sua ```Razor Page``` e primeiro crie um arquivo CS, para uma página chamada ```Index``` o arquivo deve se chamar ***Index.cshtml.cs***.
 
