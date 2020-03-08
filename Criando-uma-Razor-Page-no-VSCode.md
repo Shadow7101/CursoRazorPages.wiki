@@ -33,7 +33,7 @@ namespace Taste.Web.Pages.Settings.Category
 @page
 @model Taste.Web.Pages.Settings.Category.IndexModel
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Categorias";
     Layout = "~/Pages/Shared/_Layout.cshtml";
 }
 
