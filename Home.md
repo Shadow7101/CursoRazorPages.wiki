@@ -413,7 +413,7 @@ namespace Taste.Models.Interfaces
     }
 }
 ```
-3. Agora, dentro do projeto **Taste.DataAccess* dentro da pasta **Repository** crie a seguinte implementação da interface do item 1 (conforme o código abaixo):
+3. Agora, dentro do projeto **Taste.DataAccess** dentro da pasta **Repository** crie a seguinte implementação da interface do item 1 (conforme o código abaixo):
 
 ```c#
 using Microsoft.AspNetCore.Mvc.Rendering;
