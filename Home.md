@@ -421,7 +421,7 @@ using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using Taste.Models.Entities;
+using Taste.Domain.Entities;
 using Taste.Models.Interfaces;
 
 namespace Taste.DataAccess.Repository
@@ -437,7 +437,7 @@ namespace Taste.DataAccess.Repository
 
         public async Task<IEnumerable<SelectListItem>> GetCategoryListForDropDown()
         {
-            return await _db.Category.Select(i => new SelectListItem()
+            return await _db.Categories.Select(i => new SelectListItem()
             {
                 Text = i.Name,
                 Value = i.Id.ToString()
@@ -446,10 +446,10 @@ namespace Taste.DataAccess.Repository
 
         public async Task Update(Category entity)
         {
-            var model = await _db.Category.FirstOrDefaultAsync(x => x.Id == entity.Id);
+            var model = await _db.Categories.FirstOrDefaultAsync(x => x.Id == entity.Id);
 
             model.Name = entity.Name;
-            model.DisplayOrder = entity.DisplayOrder;
+            model.Order = entity.Order;
 
             await _db.SaveChangesAsync();
         }
