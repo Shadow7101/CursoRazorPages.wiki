@@ -260,6 +260,53 @@ namespace Taste.DataAccess
 - Se você esta usando **Visual Studio Code**, pode ver o procedimento [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS-Code)].
 - [[Aqui](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/20-dotnet-ef.PNG)] os commando corrigidos para o **Visual Studio Code**.
 - [[Aqui](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/21-dotnet-ef.PNG)] o banco de dados atualizado.
+
+### Parte 11
+
+Padrão **"Repository"**, criando ***repositório genérico***:
+
+1. No projeto **Taste.Models** crie uma pasta chamada **Interfaces**.
+2. Na pasta **Interfaces** crie uma nova classe chamada **IRepository.cs**.
+3. O código dessa classe deve ser o seguinte:
+
+```c#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Linq.Expressions;
+using System.Threading.Tasks;
+
+namespace Taste.Models.Interfaces
+{
+    public interface IRepository<T> where T : class
+    {
+        Task<T> Get(int id);
+
+        Task<IEnumerable<T>> GetAll(
+            Expression<Func<T, bool>> filter = null,
+            Func<IQueryable<T>, IOrderedEnumerable<T>> orderBy = null,
+            string includeProperties = null
+            );
+
+        Task<T> GetFirstOrDefault(
+            Expression<Func<T, bool>> filter = null,
+            string includeProperties = null
+            );
+
+        Task Add(T entity);
+        void Remove(T entity);
+        Task Remover(int id);
+    }
+}
+```
+
+
+
+
+
+
+
+
 ### Capítulo 4
 > 04/03/2020
 
