@@ -523,7 +523,14 @@ using Taste.DataAccess.Repository;
 services.AddScoped<IUnitOfWork, UnitOfWork>();
 ```
 
-### Parte 14
+### Parte 14  **Taste.Web** localize o arquivo **_Layout.cshtml**, e altere a linha que aponta para a página de privacidade, antes da alteração, ela deve ser assim:
 
-Trabalhando com as views
+```html
+               <li class="nav-item">
+                            <a class="nav-link text-white" asp-area="" asp-page="/Privacy">Privacy</a>
+                        </li>
+``` 
 
+Criando menu dropdown
+
+1. Dentro do projeto 
