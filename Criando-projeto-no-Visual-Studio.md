@@ -43,3 +43,7 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 9. Exclua a pasta **Data** do projeto **Taste.Web**:
 
  ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/13-Blank_Solution.png)
+
+10. Exclua os arquivos **Class1.cs** das bibliotecas auxiliares:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/14-Blank_Solution.PNG)
