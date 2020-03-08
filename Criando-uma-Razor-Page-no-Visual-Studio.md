@@ -16,8 +16,8 @@ Siga o passo a passo para criar uma ```Razor Page```:
 
 > Será gerada uma página, como abaixo: 
 
-![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/25-Razor-Pages.png)
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/26-Razor-Pages.png)
 
 > E uma classe ```CODE BEHIND``` como a abaixo: 
 
-![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/26-Razor-Pages.png)
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/25-Razor-Pages.png)
