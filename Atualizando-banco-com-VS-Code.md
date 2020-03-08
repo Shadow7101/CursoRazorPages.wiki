@@ -9,10 +9,6 @@ dotnet ef
 ```
 > O resultado esperado é o seguinte: 
 
-![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/19-dotnet-ef.png)
-
-> O banco de dado deverá ficar da seguinte forma:
-
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/dotnet-ef.PNG)
 
 * Caso obtenha um resultado diferente, utilize o seguinte comando para corrigir seu ambiente: 
@@ -32,7 +28,10 @@ dotnet ef migrations add Passo1 --startup-project ..\..\01-FrontEnd\Taste.Web\Ta
 ```PowerShell
 dotnet ef database update --startup-project ..\..\01-FrontEnd\Taste.Web\Taste.Web.csproj
 ```
+> O resultado esperado é o seguinte:
 
-* Veja como ficou o banco de dados:
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/19-dotnet-ef.png)
+
+> O banco de dado deverá ficar da seguinte forma:
 
 ![Banco de dados](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/database-update.PNG)
