@@ -254,6 +254,10 @@ namespace Taste.DataAccess
 }
 ```
 
+5. Execute os comando para atualizar o **Migration** e o banco de dados:
+- Se você esta usando **Visual Studio**, pode ver o procedimento [aqui].
+- Se você esta usando **Visual Studio Code**, pode ver o procedimento [aqui].
+
 ### Capítulo 4
 > 04/03/2020
 
