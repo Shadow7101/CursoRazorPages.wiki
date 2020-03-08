@@ -581,14 +581,12 @@ Criando o formulário de nova categoria.
 
 ```cs
 using Microsoft.AspNetCore.Mvc.RazorPages;
-
 namespace Taste.Web.Pages.Settings.Category
 {
     public class ItemModel : PageModel
     {
         public void OnGet()
         {
-
         }
     }
 }
@@ -603,7 +601,29 @@ namespace Taste.Web.Pages.Settings.Category
     ViewData["Title"] = "Categoria";
     Layout = "~/Pages/Shared/_Layout.cshtml";
 }
-
-<h1>Categoria</h1>
+<h1>Nova Categoria</h1>
 ```
 
+2. Altere o arquivo **index.cshtml** com o seguinte conteudo:
+
+```html
+@page
+@model Taste.Web.Pages.Settings.Category.IndexModel
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+<div class="border backgroundWhite container">
+    <div class="row">
+        <div class="col-6">
+            <h2 class="text-primary">Categorias</h2>
+        </div>
+        <div class="col-6">
+           <a asp-page="Item" class="btn btn-primary">
+               <i class="fas fa-plus"></i>
+               Nova categoria
+            </a> 
+        </div>
+    </div>
+</div>
+```
