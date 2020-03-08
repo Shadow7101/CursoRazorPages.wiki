@@ -258,7 +258,8 @@ namespace Taste.DataAccess
 5. Execute os comando para atualizar o **Migration**, adicionando o **Passo2** e atualizando banco de dados:
 - Se você esta usando **Visual Studio**, pode ver o procedimento [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS)].
 - Se você esta usando **Visual Studio Code**, pode ver o procedimento [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Atualizando-banco-com-VS-Code)].
-
+- [[Aqui](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/20-dotnet-ef.PNG)] os commando corrigidos para o **Visual Studio Code**.
+- [[Aqui](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/21-dotnet-ef.PNG)] o banco de dados atualizado.
 ### Capítulo 4
 > 04/03/2020
 
