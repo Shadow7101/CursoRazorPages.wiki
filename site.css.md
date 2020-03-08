@@ -153,4 +153,17 @@ body {
     width: 210px !important;
     margin: 0 auto;
 }
+
+
+.dropdown-menu {
+  background-color: #2c3e50!important;
+  border: 1px solid #2c3e50!important;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+  color: #fff;
+  text-decoration: none;
+  background-color:  #516376!important;
+}
+
 ```
