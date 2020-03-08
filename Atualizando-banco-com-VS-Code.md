@@ -4,7 +4,7 @@ Se você esta usando **Visual Studio Code**, deixe o terminal apontando para a p
 
 - Precisamos identificar se o Entity Framework funciona em seu ambiente, para isso digite o comando:
 ```PowerShell
-cd .\03-Infrastructure\
+cd .\03-Infrastructure\Taste.DataAccess\
 dotnet ef
 ```
 * O resultado esperado é o seguinte: 
