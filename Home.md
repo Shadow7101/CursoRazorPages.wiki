@@ -401,7 +401,7 @@ Padrão **"Repository"**, criando ***repositório especializado*** para a classe
 using Microsoft.AspNetCore.Mvc.Rendering;
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using Taste.Models.Entities;
+using Taste.Domain.Entities;
 
 namespace Taste.Models.Interfaces
 {
