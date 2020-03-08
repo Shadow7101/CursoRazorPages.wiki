@@ -1,0 +1,9 @@
+### Execute seu projeto no VSCODE
+
+Se você esta usando **Visual Studio Code**, deixe o terminal apontando para a pasta **Taste** e então execute o seguinte comando:
+
+```PowerShell
+dotnet run --project .\01-FrontEnd\Taste.Web\Taste.Web.csproj
+```
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/18-Solution.png)
