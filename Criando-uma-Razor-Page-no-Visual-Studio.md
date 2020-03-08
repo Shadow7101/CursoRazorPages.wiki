@@ -21,3 +21,9 @@ Siga o passo a passo para criar uma ```Razor Page```:
 > E uma classe ```CODE BEHIND``` como a abaixo: 
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/25-Razor-Pages.png)
+
+> Na classe ```Taste.Web\Pages\Settings\Category\index.cshtml.cs```, caso o ```namespace``` esteja errado, corrija o mesmo para:
+
+```c#
+namespace Taste.Web.Pages.Settings.Category
+```
