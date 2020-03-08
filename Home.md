@@ -577,4 +577,33 @@ Criando o formulário de nova categoria.
 
 1. No projeto **Taste.Web** dentro da pasta **Category** (Taste.Web\Pages\Settings\Category\), crie uma nova ```Razor Page``` chamada **Item**:
 
-> Lembre-se que toda a ```Razor Page``` é composta por dor arquivos, no caso **Item.cshtml** e a equivalente **Item.chtml.cs**.
+- Crie o arquivo **Item.cshtml.cs** com o seguinte conteudo:
+
+```cs
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace Taste.Web.Pages.Settings.Category
+{
+    public class ItemModel : PageModel
+    {
+        public void OnGet()
+        {
+
+        }
+    }
+}
+```
+
+- Crie o arquivo **Item.cshtml** com o seguinte conteudo:
+
+```html
+@page
+@model Taste.Web.Pages.Settings.Category.ItemModel
+@{
+    ViewData["Title"] = "Categoria";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Categoria</h1>
+```
+
