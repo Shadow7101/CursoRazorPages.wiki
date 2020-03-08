@@ -511,3 +511,8 @@ namespace Taste.DataAccess.Repository
     }
 }
 ```
+
+### Parte 14
+
+Trabalhando com as views
+
