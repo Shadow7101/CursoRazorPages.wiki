@@ -47,3 +47,7 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 10. Exclua os arquivos **Class1.cs** das bibliotecas auxiliares:
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/14-Blank_Solution.PNG)
+
+> O formato final do projeto é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/15-Solution.png)
