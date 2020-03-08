@@ -31,3 +31,7 @@ start-process -FilePath 'C:\Program Files (x86)\Google\Chrome\Application\chrome
 dotnet run --project .\01-FrontEnd\Taste.Web\Taste.Web.csproj
 cls
 ```
+
+> O resultado esperado é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/16-Solution.png)
