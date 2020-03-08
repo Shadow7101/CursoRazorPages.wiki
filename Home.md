@@ -511,6 +511,17 @@ namespace Taste.DataAccess.Repository
     }
 }
 ```
+5. Altere a classe **Startup.cs** do projeto **Taste.Web** acrescentando as seguintes referências:
+
+```c#
+using Taste.Models.Interfaces;
+using Taste.DataAccess.Repository;
+```
+
+6. Então acrescente a seguinte linha na área **ConfigureServices**:
+```c#
+services.AddScoped<IUnitOfWork, UnitOfWork>();
+```
 
 ### Parte 14
 
