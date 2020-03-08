@@ -10,6 +10,14 @@ Siga o passo a passo para criar uma ```Razor Page```:
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/23-Razor-Pages.png)
 
-3. Na janela ```Add Razor Page``` coloque um visto no item ```Generate PageModel class``` e selecione o layout conforme indicado abaixo: 
+3. Na janela ```Add Razor Page``` coloque um visto no item ```Generate PageModel class``` e selecione o layout conforme indicado abaixo, e clique em ```Add``` : 
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/24-Razor-Pages.png)
+
+> Será gerada uma página, como abaixo: 
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/25-Razor-Pages.png)
+
+> E uma classe ```CODE BEHIND``` como a abaixo: 
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/26-Razor-Pages.png)
