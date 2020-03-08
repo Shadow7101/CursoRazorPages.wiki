@@ -390,21 +390,71 @@ namespace Taste.DataAccess.Repository
 }
 ```
 
+### Parte 12
+
+Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**:
+
+1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **ICategoryRepository.cs**.
+2. O código de **ICategoryRepository.cs** deve ser o seguinte:
+
+```c#
+using Microsoft.AspNetCore.Mvc.Rendering;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using Taste.Models.Entities;
+
+namespace Taste.Models.Interfaces
+{
+    public interface ICategoryRepository : IRepository<Category>
+    {
+        Task<IEnumerable<SelectListItem>> GetCategoryListForDropDown();
+
+        Task Update(Category entity);
+    }
+}
+```
+3. Agora, dentro do projeto **Taste.DataAccess* dentro da pasta **Repository** crie a seguinte implementação da interface do item 1 (conforme o código abaixo):
+
+```c#
+using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.EntityFrameworkCore;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Taste.Models.Entities;
+using Taste.Models.Interfaces;
+
+namespace Taste.DataAccess.Repository
+{
+    public class CategoryRepository : BaseRepository<Category>, ICategoryRepository
+    {
+        private readonly ApplicationDbContext _db;
+
+        public CategoryRepository(ApplicationDbContext db) : base(db)
+        {
+            _db = db;
+        }
+
+        public async Task<IEnumerable<SelectListItem>> GetCategoryListForDropDown()
+        {
+            return await _db.Category.Select(i => new SelectListItem()
+            {
+                Text = i.Name,
+                Value = i.Id.ToString()
+            }).ToListAsync();
+        }
+
+        public async Task Update(Category entity)
+        {
+            var model = await _db.Category.FirstOrDefaultAsync(x => x.Id == entity.Id);
+
+            model.Name = entity.Name;
+            model.DisplayOrder = entity.DisplayOrder;
+
+            await _db.SaveChangesAsync();
+        }
+    }
+}
+```
 
 
-
-
-
-
-### Capítulo 4
-> 04/03/2020
-
-Trabalhando com entidades, repositórios e a metodologia Unit Of Work.
-
-- Criada das as interfaces e classes do DDD.
-- Criada a interface e classe UnitOfWork
-- Criada a classe/tabela Category de exemplo.
-- Criado migration
-- Atualizado o banco de dados
-
-Criei um artigo [Entity Framework Troubleshooting](https://github.com/Shadow7101/CursoRazorPages/wiki/Entity-Framework-Troubleshooting), pode ajudar se alguem (eu) tiver problema no Entity Framework no futuro.
