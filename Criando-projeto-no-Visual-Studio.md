@@ -6,6 +6,6 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 
 ![Solução em branco](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/01-Blank_Solution.png)
 
-1. Escolhendo a opção em branco, digite o nome da solução a ser criada e a pasta onde ela será criada:
+2. Escolhendo a opção em branco, digite o nome da solução a ser criada e a pasta onde ela será criada:
 
 ![Blank_Solution.png](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/02-Blank_Solution.png)
