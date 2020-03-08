@@ -37,5 +37,5 @@ namespace Taste.Web.Pages.Settings.Category
     Layout = "~/Pages/Shared/_Layout.cshtml";
 }
 
-<h1>Index</h1>
+<h1>Categorias</h1>
 ```
