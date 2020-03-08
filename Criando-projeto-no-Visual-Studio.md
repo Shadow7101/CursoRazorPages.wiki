@@ -20,4 +20,10 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/05-Blank_Solution.png) 
 
+5. Selecionando o projeto do tipo Web Core: 
+
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/06-Blank_Solution.png)
+
+6. Definindo o nome do projeto e o local onde vai ser salvo:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/07-Blank_Solution.png) 
