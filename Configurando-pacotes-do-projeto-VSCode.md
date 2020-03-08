@@ -26,3 +26,19 @@ rd .\01-FrontEnd\Taste.Web\Data
 del .\01-FrontEnd\Taste.Web\app.db
 cd
 ```
+
+> O resultado esperado para o projeto **Taste.Web** é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/17-Solution-a.png)
+
+> O resultado esperado para o projeto **Taste.Application** é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/17-Solution-b.png)
+
+> O resultado esperado para o projeto de **Taste.Domain** é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/17-Solution-c.png)
+
+> O resultado esperad para o projeto de **Taste.DataAccess** é o seguinte:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/17-Solution-d.png)
