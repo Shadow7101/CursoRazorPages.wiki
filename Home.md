@@ -232,7 +232,27 @@ namespace Taste.Domain.Entities
     }
 }
 ```
+4. Ajuste o código da classe **ApplicationDbContext.cs** do projeto **Taste.DataAccess** acescentando o **DbSet** para a classe **Category.cs**, o resultado esperado é o abaixo:
 
+```c#
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
+using Taste.Domain.Entities;
+
+namespace Taste.DataAccess
+{
+    public class ApplicationDbContext : IdentityDbContext
+    {
+        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
+        {
+
+        }
+
+        public DbSet<Category> Categories { get; set; }
+
+    }
+}
+```
 
 ### Capítulo 4
 > 04/03/2020
