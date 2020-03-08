@@ -31,3 +31,7 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 7. Definindo o tipo de projeto, no caso **Web Application**, com autenticação do tipo **Individual User Account**:
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/08-Blank_Solution.PNG)
+
+8. Criando as bibliotecas de classe auxiliares:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/10-Blank_Solution.png)
