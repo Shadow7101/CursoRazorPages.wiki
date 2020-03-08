@@ -251,7 +251,6 @@ namespace Taste.DataAccess
         }
 
         public DbSet<Category> Categories { get; set; }
-01-FrontEnd\Taste.Web\wwwroot\css\site.css
     }
 }
 ```
