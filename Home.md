@@ -456,5 +456,58 @@ namespace Taste.DataAccess.Repository
     }
 }
 ```
+### Parte 13
 
+Padrão **"UnitOfWork"**:
 
+1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **IUnitOfWork.cs**.
+2. O código dessa classe deve ser o seguinte:
+
+```c#
+using System;
+using System.Threading.Tasks;
+
+namespace Taste.Models.Interfaces
+{
+    public interface IUnitOfWork : IDisposable
+    {
+        ICategoryRepository Category { get; }
+        Task Save();
+    }
+}
+```
+3. Agora, dentro do projeto **Taste.DataAccess** dentro da pasta **Repository** crie a classe **UnitOfWork.cs**.
+4. Abaixo, o código da classe **UnitOfWork.cs**:
+```c#
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Threading.Tasks;
+using Taste.Models.Interfaces;
+
+namespace Taste.DataAccess.Repository
+{
+    public class UnitOfWork : IUnitOfWork
+    {
+        private readonly ApplicationDbContext context;
+
+        public UnitOfWork(ApplicationDbContext _context)
+        {
+            context = _context;
+            Category = new CategoryRepository(context);
+        }
+
+        public ICategoryRepository Category { get; private set; }
+
+        public async Task Save()
+        {
+            await context.SaveChangesAsync();
+        }
+
+        public void Dispose()
+        {
+            context.Dispose();
+        }
+    }
+}
+```
