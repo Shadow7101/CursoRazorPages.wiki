@@ -27,3 +27,8 @@ Siga o passo a passo para criar uma ```Razor Page```:
 ```c#
 namespace Taste.Web.Pages.Settings.Category
 ```
+5. Na página ```Taste.Web\Pages\Settings\Category\index.cshtml```, caso o ```@model``` esteja errado, corrija o mesmo para:
+
+```c#
+@model Taste.Web.Pages.Settings.Category.IndexModel
+```
