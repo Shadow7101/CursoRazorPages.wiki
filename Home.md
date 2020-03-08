@@ -8,9 +8,10 @@ Criando projetos:
 > O sistema esta seguindo a arquitetura **DDD** onde o sistema fica separado em camadas, considerando a camada de FrontEnd (***01-FrontEnd***), onde teremos o projeto Web, geralmente com o no da Solução, seguido de Web (exemplo ***Taste.Web***).
 
 - Veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/arquitetura.PNG)] como ficou a arquitetura.
+
 - Caso esteja usando **Visual Studio** veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Criando-projeto-no-Visual-Studio)] o passo a passo para criar o projeto.
+
 - Se você esta usando ***Visual Studio Code*** pegue [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Criando-projeto-no-Visual-Studio-Code)] os comandos de ***Terminal*** para criar seu projeto.
-- Se você não esta usando o nosso ***VS Code***, da uma boa olhada na arquitetura e exclua as classes **Class1.cs** que são criadas automaticamente para os projetos do tipo **classlibrary**.
 
 ### Parte 2
 
