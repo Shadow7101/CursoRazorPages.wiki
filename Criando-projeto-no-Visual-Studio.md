@@ -27,3 +27,7 @@ Se você esta usando ***Visual Studio*** execute esse passo a passo para criar n
 6. Definindo o nome do projeto e o local onde vai ser salvo:
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/07-Blank_Solution.png) 
+
+7. Definindo o tipo de projeto, no caso **Web Application**, com autenticação do tipo **Individual User Account**:
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/08-Blank_Solution.PNG)
