@@ -204,6 +204,36 @@ Atualizando banco de dados:
 
 Criando a classe/tabela **Category**:
 
+1. No projeto **Taste.Domain** crie uma nova pasta chamada **Entities**.
+2. Dentro desta nova pasta crie uma classe chamada **Category.cs**:
+3. Ajuste o código da classe para que fique da seguinte forma:
+
+```c#
+using System;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace Taste.Domain.Entities
+{
+    public class Category
+    {
+        [Key]
+        [Column("CategoryId")]
+        public short Id { get; set; }
+
+        [Required(ErrorMessage = "Este campo é de preenchimento obrigatório!")]
+        [StringLength(100)]
+        [Display(Name = "Nome da categoria")]
+        public string Name { get; set; }
+
+        [Range(1, 32000, ErrorMessage = "O valor deste campo não é válido!")]
+        [Display(Name = "Ordem de exibição")]
+        public short Order { get; set; }
+    }
+}
+```
+
+
 ### Capítulo 4
 > 04/03/2020
 
