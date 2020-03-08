@@ -7,8 +7,11 @@ Se você esta usando **Visual Studio Code**, deixe o terminal apontando para a p
 cd .\03-Infrastructure\Taste.DataAccess\
 dotnet ef
 ```
-* O resultado esperado é o seguinte: 
+> O resultado esperado é o seguinte: 
 
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/19-dotnet-ef.png)
+
+> O banco de dado deverá ficar da seguinte forma:
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/dotnet-ef.PNG)
 
