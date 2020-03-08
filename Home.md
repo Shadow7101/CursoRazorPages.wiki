@@ -554,17 +554,27 @@ Criando a área de **Category** no projeto:
 ```html
 <li class="nav-item dropdown">
     <a href="" class="nav-link text-white dropdown-toggle" href="#" data-toggle="dropdown">
-        Settings
+        Configurações
     </a>
     <div class="dropdown-menu">
         <a class="dropdown-item text-white" asp-page="/Settings/Category/Index">
-            Category
+            Categorias
         </a>
     </div>
 </li>
 ``` 
 
-5. Execute o projeto e veja se esta tudo como esperado.
+5. Na página Taste.Web\Pages\Settings\Category\index.cshtml, substitua a palavra ***index*** por ***Categorias***, no título e no documento.
+
+6. Execute o projeto e veja se esta tudo como esperado.
 
 > Execute seu projeto, veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Execute-seu-projeto-no-VSCODE)] o procedimento para o **Visual Studio Code**.
 > Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
+
+### Parte 15 
+
+Criando o formulário de nova categoria.
+
+1. No projeto **Taste.Web** dentro da pasta **Category** (Taste.Web\Pages\Settings\Category\), crie uma nova ```Razor Page``` chamada **Item**:
+
+> Lembre-se que toda a ```Razor Page``` é composta por dor arquivos, no caso **Item.cshtml** e a equivalente **Item.chtml.cs**.
