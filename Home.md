@@ -582,7 +582,7 @@ Criando a área de **Category** no projeto:
 
 ### Parte 15 
 
-Criando o formulário de nova categoria.
+Criando a página Categoria Item.
 
 1. No projeto **Taste.Web** dentro da pasta **Category** (Taste.Web\Pages\Settings\Category\), crie uma nova ```Razor Page``` chamada **Item**:
 
@@ -619,7 +619,7 @@ namespace Taste.Web.Pages.Settings.Category
 @page
 @model Taste.Web.Pages.Settings.Category.IndexModel
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Categorias";
     Layout = "~/Pages/Shared/_Layout.cshtml";
 }
 <div class="border backgroundWhite container">
@@ -628,11 +628,79 @@ namespace Taste.Web.Pages.Settings.Category
             <h2 class="text-primary">Categorias</h2>
         </div>
         <div class="col-6 text-right">
-           <a asp-page="Item" class="btn btn-primary">
-               <i class="fas fa-plus"></i>
-               Nova categoria
-            </a> 
+            <a asp-page="Item" class="btn btn-primary">
+                <i class="fas fa-plus"></i>
+                Nova categoria
+            </a>
         </div>
     </div>
 </div>
+```
+
+### Parte 15 
+
+Criando o serviço que lista categorias.
+
+1. Crie uma pasta no projeto chamada **Controllers**.
+
+2. Dentro da pasta **Controllers** crie uma nova classe chamada **CategoryController.cs**.
+
+3. Altere o conteudo do arquivo **CategoryController.cs** para o seguinte:
+
+```c#
+using Microsoft.AspNetCore.Mvc;
+using Taste.Models.Interfaces;
+using System;
+
+namespace Taste.Web.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class CategoryController : Controller
+    {
+        private readonly IUnitOfWork unitOfWork;
+
+        public CategoryController(IUnitOfWork _unitOfWork)
+        {
+            this.unitOfWork = _unitOfWork;
+        }
+
+        [HttpGet]
+        public IActionResult Get()
+        {
+            try
+            {
+                var l = this.unitOfWork.Category.GetAll();
+                return Json(new { data = l });
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(ex.Message);
+            }
+        }
+    }
+}
+```
+
+4. Execute o projeto e veja se esta tudo como esperado.
+
+> Execute seu projeto, veja [[aqui](https://github.com/Shadow7101/CursoRazorPages/wiki/Execute-seu-projeto-no-VSCODE)] o procedimento para o **Visual Studio Code**.
+> Para executar o projeto no **Visual Studio**, basta pressionar **F5**.
+> Caso o controller esteja funcionando corretamente o resultado ao clicar no endereço [[https://localhost:5001/api/Category](https://localhost:5001/api/Category)] será o seguinte:
+
+```json
+{
+  "data": {
+    "result": [],
+    "id": 152,
+    "exception": null,
+    "status": 5,
+    "isCanceled": false,
+    "isCompleted": true,
+    "isCompletedSuccessfully": true,
+    "creationOptions": 0,
+    "asyncState": null,
+    "isFaulted": false
+  }
+}
 ```
