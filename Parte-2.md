@@ -13,3 +13,6 @@
 
 </Project>
 ```
+
+
+![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/15-Solution.png)
