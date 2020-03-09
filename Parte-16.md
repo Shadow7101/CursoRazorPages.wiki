@@ -10,7 +10,7 @@ Criando o serviço que lista categorias.
 
 ```c#
 using Microsoft.AspNetCore.Mvc;
-using Taste.Models.Interfaces;
+using Taste.Domain.Interfaces;
 using System;
 
 namespace Taste.Web.Controllers
