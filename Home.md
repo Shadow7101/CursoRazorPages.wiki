@@ -27,3 +27,5 @@ Parte 11: [Padrão **"Repository"**, criando ***repositório genérico***](https
 Parte 12: [Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**:](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-12).
 
 Parte 13: [Padrão "UnitOfWork"](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-13).
+
+Parte 14: [Criando a área de **Category** no projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-14).
