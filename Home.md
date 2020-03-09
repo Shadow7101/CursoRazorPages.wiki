@@ -521,9 +521,18 @@ using Taste.Models.Interfaces;
 using Taste.DataAccess.Repository;
 ```
 
-6. Então acrescente a seguinte linha na área **ConfigureServices**:
+6. Então altere a área **ConfigureServices** para que fique da seguinte forma:
 ```c#
-services.AddScoped<IUnitOfWork, UnitOfWork>();
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddDbContext<ApplicationDbContext>(options => options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection")));
+    services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true).AddEntityFrameworkStores<ApplicationDbContext>();
+
+    services.AddScoped<IUnitOfWork, UnitOfWork>();
+
+    services.AddMvc(options => options.EnableEndpointRouting = false).SetCompatibilityVersion(Microsoft.AspNetCore.Mvc.CompatibilityVersion.Version_3_0);
+    services.AddControllersWithViews().AddRazorRuntimeCompilation();
+}
 ```
 
 ### Parte 14 
@@ -618,7 +627,7 @@ namespace Taste.Web.Pages.Settings.Category
         <div class="col-6">
             <h2 class="text-primary">Categorias</h2>
         </div>
-        <div class="col-6">
+        <div class="col-6 text-right">
            <a asp-page="Item" class="btn btn-primary">
                <i class="fas fa-plus"></i>
                Nova categoria
