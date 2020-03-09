@@ -16,4 +16,6 @@ Parte 6: [Referenciando os projetos](https://github.com/Shadow7101/CursoRazorPag
 
 Parte 7: [Ajuste do CSS do front-end](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-7).
 
-Parte 8: [Acrescentando os seguintes plugins ao projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-8)
+Parte 8: [Acrescentando os seguintes plugins ao projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-8).
+
+Parte 9: [Atualizando banco de dados](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-9).
