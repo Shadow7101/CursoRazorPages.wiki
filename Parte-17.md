@@ -69,7 +69,7 @@ function loadList() {
                     return `<div class="row">
                                 <div class="col-6 text-center">
                                     <a href="/Settings/Category/Item?id=${data}" class="btn btn-primary text-white" style="cursor: pointer;">
-                                    <i class="fas fa-save"></i>&nbsp;Editar
+                                    <i class="fas fa-pen"></i>&nbsp;Editar
                                     </a>
                                 </div>
                                 <div class="col-6 text-center">
