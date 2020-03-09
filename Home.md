@@ -15,3 +15,5 @@ Parte 5: [Ajustando arquivo **startup.cs** a camada de frontend](https://github.
 Parte 6: [Referenciando os projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-6).
 
 Parte 7: [Ajuste do CSS do front-end](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-7).
+
+Parte 8: [Acrescentando os seguintes plugins ao projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-8)
