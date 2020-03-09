@@ -1,6 +1,6 @@
 [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
 
-## Corrigindo o framework dos projetos.
+## Padrão **Repository**.
 
 Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**:
 
