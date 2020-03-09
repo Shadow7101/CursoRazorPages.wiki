@@ -32,4 +32,6 @@ Parte 14: [Criando a área de **Category** no projeto](https://github.com/Shadow
 
 Parte 15: [Criando a página Categoria Item](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-15).
 
-Parte 16: [Criando o serviço que lista categorias](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-16)
+Parte 16: [Criando o serviço que lista categorias](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-16).
+
+Parte 17: [Criando a tabela que lista categorias](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-17).
