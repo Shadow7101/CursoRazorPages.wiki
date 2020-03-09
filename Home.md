@@ -35,3 +35,5 @@ Parte 15: [Criando a página Categoria Item](https://github.com/Shadow7101/Curso
 Parte 16: [Criando o serviço que lista categorias](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-16).
 
 Parte 17: [Criando a tabela que lista categorias](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-17).
+
+Parte 18: [Modelo final da Item de categoria](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-18)
