@@ -11,7 +11,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 using Taste.Domain.Entities;
 
-namespace Taste.Models.Interfaces
+namespace Taste.Domain.Interfaces
 {
     public interface ICategoryRepository : IRepository<Category>
     {
@@ -30,7 +30,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Taste.Domain.Entities;
-using Taste.Models.Interfaces;
+using Taste.Domain.Interfaces;
 
 namespace Taste.DataAccess.Repository
 {
