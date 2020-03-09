@@ -8,4 +8,8 @@ Parte 2: [Ajustando o FrameWork dos projetos](https://github.com/Shadow7101/Curs
 
 Parte 3: [Adicionando referência aos projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-3).
 
-Parte 4: [Criando o contexto de acesso a dados do projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-4)
+Parte 4: [Criando o contexto de acesso a dados do projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-4).
+
+Parte 5: [Ajustando arquivo **startup.cs** a camada de frontend](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-5).
+
+Parte 6: [Referenciando os projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-6).
