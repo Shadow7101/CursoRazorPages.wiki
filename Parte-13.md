@@ -2,19 +2,76 @@
 
 ## Padrão **"UnitOfWork"**
 
-> Quando criamos projetos pela linha de comando (ou não) nem sempre o dotnet cria todos os projetos apontando para o mesmo framework, sendo assim se faz necessário abrir o **arquivo de projeto** de todos os projetos e checar para **qual framework** este arquivo esta apontando, minha preferencia é o último framework estável, veja o modelo abaixo:
+1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **IUnitOfWork.cs**.
+2. O código dessa classe deve ser o seguinte:
 
-```xml
-<Project Sdk="Microsoft.NET.Sdk">
+```c#
+using System;
+using System.Threading.Tasks;
 
-  <PropertyGroup>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
-  </PropertyGroup>
+namespace Taste.Models.Interfaces
+{
+    public interface IUnitOfWork : IDisposable
+    {
+        ICategoryRepository Category { get; }
+        Task Save();
+    }
+}
+```
+3. Agora, dentro do projeto **Taste.DataAccess** dentro da pasta **Repository** crie a classe **UnitOfWork.cs**.
+4. Abaixo, o código da classe **UnitOfWork.cs**:
+```c#
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Threading.Tasks;
+using Taste.Models.Interfaces;
 
-</Project>
+namespace Taste.DataAccess.Repository
+{
+    public class UnitOfWork : IUnitOfWork
+    {
+        private readonly ApplicationDbContext context;
+
+        public UnitOfWork(ApplicationDbContext _context)
+        {
+            context = _context;
+            Category = new CategoryRepository(context);
+        }
+
+        public ICategoryRepository Category { get; private set; }
+
+        public async Task Save()
+        {
+            await context.SaveChangesAsync();
+        }
+
+        public void Dispose()
+        {
+            context.Dispose();
+        }
+    }
+}
+```
+5. Altere a classe **Startup.cs** do projeto **Taste.Web** acrescentando as seguintes referências:
+
+```c#
+using Taste.Models.Interfaces;
+using Taste.DataAccess.Repository;
 ```
 
+6. Então altere a área **ConfigureServices** para que fique da seguinte forma:
+```c#
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddDbContext<ApplicationDbContext>(options => options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection")));
+    services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true).AddEntityFrameworkStores<ApplicationDbContext>();
 
-![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/15-Solution.png)
+    services.AddScoped<IUnitOfWork, UnitOfWork>();
+
+    services.AddMvc(options => options.EnableEndpointRouting = false).SetCompatibilityVersion(Microsoft.AspNetCore.Mvc.CompatibilityVersion.Version_3_0);
+    services.AddControllersWithViews().AddRazorRuntimeCompilation();
+}
+```
 
 [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
