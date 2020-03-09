@@ -1,7 +1,5 @@
 [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
 
-# Parte 3
-
 ## Adicionando referência aos projetos
 
 Adicionando referências as bibliotecas nos projetos:
