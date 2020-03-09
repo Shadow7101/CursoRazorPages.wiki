@@ -6,4 +6,6 @@ Parte 1: [Criando a solução](https://github.com/Shadow7101/CursoRazorPages/wik
 
 Parte 2: [Ajustando o FrameWork dos projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-2).
 
-Parte 3: [Adicionando referência aos projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-2).
+Parte 3: [Adicionando referência aos projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-3).
+
+Parte 4: [Criando o contexto de acesso a dados do projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-4)
