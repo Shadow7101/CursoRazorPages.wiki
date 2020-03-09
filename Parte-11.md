@@ -50,7 +50,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Threading.Tasks;
-using Taste.Models.Interfaces;
+using Taste.Domain.Interfaces;
 
 namespace Taste.DataAccess.Repository
 {
