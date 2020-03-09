@@ -11,7 +11,8 @@ Os seguintes plugins vão ser utilizados pelo projeto:
 - [Tiny Docs](https://www.tiny.cloud/docs/demo/full-featured/) ([CDN](https://www.tiny.cloud/my-account/dashboard)).
 - [jquery.timepicker](http://www.jonthornton.com/jquery-timepicker/).
 
-Para acrescentar os plugins, acrescente os seguintes `links` CSS no topo do arquivo **_Layout.cshtml**
+Para acrescentar os plugins, acrescente os seguintes `links` CSS no topo do arquivo **_Layout.cshtml**:
+
 ```html
 <!--CSS:-->
 <link rel="stylesheet" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css" />        
@@ -20,7 +21,8 @@ Para acrescentar os plugins, acrescente os seguintes `links` CSS no topo do arqu
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-timepicker/1.10.0/jquery.timepicker.css" />
 ```
 
-Acrescemte o seguintes `links` JS no rodapé do arquivo **_Layout.cshtml**
+Acrescente o seguintes `links` JS no rodapé do arquivo **_Layout.cshtml**:
+
 ```html
 <!--JS-->
 <script src="https://kit.fontawesome.com/e19c476714.js"></script>
@@ -33,6 +35,6 @@ Acrescemte o seguintes `links` JS no rodapé do arquivo **_Layout.cshtml**
 <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
 <script src="https://cloud.tinymce.com/stable/tinymce.min.js?apiKey=g28lhnxtlihu4l4a381gw7tz47voznshwbi10lmsvlekrfme"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-timepicker/1.10.0/jquery.timepicker.js"></script>  
-``
+```
 
 [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
