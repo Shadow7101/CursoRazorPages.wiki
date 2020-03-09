@@ -1,4 +1,4 @@
-> [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
+[[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
 
 # Parte 1 
 
@@ -12,4 +12,4 @@
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/15-Solution.png)
 
-> [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
+[[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
