@@ -24,6 +24,6 @@ Parte 10: [Criando a classe/tabela Category](https://github.com/Shadow7101/Curso
 
 Parte 11: [Padrão **"Repository"**, criando ***repositório genérico***](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-11).
 
-Parte 12: [Corrigindo o framework dos projetos](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-12).
+Parte 12: [Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**:](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-12).
 
 Parte 13: [Padrão "UnitOfWork"](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-13).
