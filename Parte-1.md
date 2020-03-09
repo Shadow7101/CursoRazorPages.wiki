@@ -9,3 +9,5 @@
 > A arquitura final é a seguinte: 
 
 ![](https://github.com/Shadow7101/CursoRazorPages/blob/master/01-FrontEnd/Taste.Web/wwwroot/Images/documentos/15-Solution.png)
+
+> [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
