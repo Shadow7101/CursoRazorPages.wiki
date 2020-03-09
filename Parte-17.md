@@ -55,21 +55,31 @@ function loadList() {
             "type": "GET",
             "datatype": "json"
         },
-        "columns": [
-            { "data": "name", "width": "40%" },
-            { "data": "order", "width": "30%" },
+        "columns": [{
+                "data": "name",
+                "width": "40%"
+            },
+            {
+                "data": "order",
+                "width": "30%"
+            },
             {
                 "data": "id",
                 "render": function (data) {
-                    return `<div class="text-center">
-                                <a href="/Settings/Category/Item?id=${data} class="btn btn-success text-white" style="cursor: pointer; width: 100%;">
-                                    <i class="far far-edit"></i>Editar
-                                </a>
-                                <a href="/Settings/Category/Item?id=${data} class="btn btn-success text-white" style="cursor: pointer; width: 100%;">
-                                    <i class="far far-trash-alt"></i>Excluir
-                                </a>
+                    return `<div class="row">
+                                <div class="col-6 text-center">
+                                    <a href="/Settings/Category/Item?id=${data}" class="btn btn-primary text-white" style="cursor: pointer;">
+                                    <i class="fas fa-save"></i>&nbsp;Editar
+                                    </a>
+                                </div>
+                                <div class="col-6 text-center">
+                                    <a href="/Settings/Category/Item?id=${data}" class="btn btn-danger text-white" style="cursor: pointer;">
+                                    <i class="fas fa-trash"></i>&nbsp;Excluir
+                                    </a>
+                                </div>
                             </div>`;
-                }, "width": "30%"
+                },
+                "width": "30%"
             }
         ],
         "language": {
