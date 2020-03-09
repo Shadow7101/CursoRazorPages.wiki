@@ -2,14 +2,14 @@
 
 ## Padrão **"UnitOfWork"**
 
-1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **IUnitOfWork.cs**.
+1. Crie uma nova classe dentro do projeto **Taste.Domain** na pasta **Interfaces** chamada **IUnitOfWork.cs**.
 2. O código dessa classe deve ser o seguinte:
 
 ```c#
 using System;
 using System.Threading.Tasks;
 
-namespace Taste.Models.Interfaces
+namespace Taste.Domain.Interfaces
 {
     public interface IUnitOfWork : IDisposable
     {
@@ -25,7 +25,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Threading.Tasks;
-using Taste.Models.Interfaces;
+using Taste.Domain.Interfaces;
 
 namespace Taste.DataAccess.Repository
 {
@@ -56,7 +56,7 @@ namespace Taste.DataAccess.Repository
 5. Altere a classe **Startup.cs** do projeto **Taste.Web** acrescentando as seguintes referências:
 
 ```c#
-using Taste.Models.Interfaces;
+using Taste.Domain.Interfaces;
 using Taste.DataAccess.Repository;
 ```
 
