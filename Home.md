@@ -20,4 +20,6 @@ Parte 08: [Acrescentando os seguintes plugins ao projeto](https://github.com/Sha
 
 Parte 09: [Atualizando banco de dados](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-9).
 
-Parte 10: [Criando a classe/tabela Category](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-10)
+Parte 10: [Criando a classe/tabela Category](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-10).
+
+Parte 11: [Padrão **"Repository"**, criando ***repositório genérico***](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-11).
