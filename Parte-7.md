@@ -4,7 +4,7 @@
 
 1. Altere o arquivo **site.css**(01-FrontEnd\Taste.Web\wwwroot\css\site.css) para que fique como o neste [[link](https://github.com/Shadow7101/CursoRazorPages/wiki/site.css)].
 
-2. Acesse o site [Bootswatch](https://bootswatch.com) e escolha o tema **Flat and modern**, faça downlaod do arquivo `bootstrap.css` desse tema, salve na pasta **Taste.Web\wwwroot\css** e substitua o link para este arquivo na página ***Taste.Web\Pages\Shared\\_Layout.cshtml***.
+2. Acesse o site [[Bootswatch](https://bootswatch.com)] e escolha o tema **Flat and modern**, faça downlaod do arquivo `bootstrap.css` desse tema, salve na pasta **Taste.Web\wwwroot\css** e substitua o link para este arquivo na página ***Taste.Web\Pages\Shared\\_Layout.cshtml***.
 
 3. Ainda no mesmo arquivo, na tag ```<header>```, a primeira depois de ```<body>``` subistitua a classe **bg-white** por **bg-primary**.
 
