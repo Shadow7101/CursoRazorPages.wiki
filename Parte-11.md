@@ -5,7 +5,7 @@
 
 Padrão **"Repository"**, criando ***repositório genérico***:
 
-1. No projeto **Taste.Models** crie uma pasta chamada **Interfaces**.
+1. No projeto **Taste.Domain** crie uma pasta chamada **Interfaces**.
 2. Na pasta **Interfaces** crie uma nova classe chamada **IRepository.cs**.
 3. O código dessa classe deve ser o seguinte:
 
@@ -16,7 +16,7 @@ using System.Linq;
 using System.Linq.Expressions;
 using System.Threading.Tasks;
 
-namespace Taste.Models.Interfaces
+namespace Taste.Domain.Interfaces
 {
     public interface IRepository<T> where T : class
     {
