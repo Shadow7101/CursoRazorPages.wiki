@@ -19,3 +19,5 @@ Parte 7: [Ajuste do CSS do front-end](https://github.com/Shadow7101/CursoRazorPa
 Parte 8: [Acrescentando os seguintes plugins ao projeto](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-8).
 
 Parte 9: [Atualizando banco de dados](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-9).
+
+Parte 10: [Criando a classe/tabela Category](https://github.com/Shadow7101/CursoRazorPages/wiki/Parte-10)
