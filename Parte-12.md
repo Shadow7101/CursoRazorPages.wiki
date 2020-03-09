@@ -2,7 +2,7 @@
 
 ## Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**.
 
-1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **ICategoryRepository.cs**.
+1. Crie uma nova classe dentro do projeto **Taste.Domain** na pasta **Interfaces** chamada **ICategoryRepository.cs**.
 2. O código de **ICategoryRepository.cs** deve ser o seguinte:
 
 ```c#
