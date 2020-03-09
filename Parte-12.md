@@ -1,8 +1,6 @@
 [[Voltar](https://github.com/Shadow7101/CursoRazorPages/wiki)]
 
-## Padrão **Repository**.
-
-Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**:
+## Padrão **"Repository"**, criando ***repositório especializado*** para a classe **Category**.
 
 1. Crie uma nova classe dentro do projeto **Taste.Models** na pasta **Interfaces** chamada **ICategoryRepository.cs**.
 2. O código de **ICategoryRepository.cs** deve ser o seguinte:
