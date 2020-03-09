@@ -12,6 +12,7 @@ Criando o serviço que lista categorias.
 using Microsoft.AspNetCore.Mvc;
 using Taste.Domain.Interfaces;
 using System;
+using System.Threading.Tasks;
 
 namespace Taste.Web.Controllers
 {
@@ -27,11 +28,11 @@ namespace Taste.Web.Controllers
         }
 
         [HttpGet]
-        public IActionResult Get()
+        public async Task<IActionResult> Get()
         {
             try
             {
-                var l = this.unitOfWork.Category.GetAll();
+                var l = await this.unitOfWork.Category.GetAll();
                 return Json(new { data = l });
             }
             catch (Exception ex)
