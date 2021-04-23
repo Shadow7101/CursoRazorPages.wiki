@@ -5,19 +5,19 @@ Se você esta usando ***Visual Studio Code***, deixe o terminal apontando para a
 ```PowerShell
 cd .\01-FrontEnd\Taste.Web\
 dotnet remove package Microsoft.EntityFrameworkCore.Sqlite
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer
-dotnet add package Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 3.1.14
+dotnet add package Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation --version 3.1.14
 dotnet add package Stripe.net
 cd ..\..
 cd .\02-Business\Taste.Domain\
-dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
-dotnet add package Microsoft.AspNetCore.MVC
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 3.1.14
+dotnet add package Microsoft.AspNetCore.MVC --version 2.2.0
 cd ..\..
 cd .\03-Infrastructure\Taste.DataAccess\
-dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
-dotnet add package Microsoft.EntityFrameworkCore.SqlServer
-dotnet add package Microsoft.AspNetCore.MVC
-dotnet add package Microsoft.EntityFrameworkCore.Design
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 3.1.14
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 3.1.14
+dotnet add package Microsoft.AspNetCore.MVC --version 2.2.0
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 3.1.14
 cd ..\..
 del .\01-FrontEnd\Taste.Web\data\Migrations\*.cs
 rd .\01-FrontEnd\Taste.Web\data\Migrations\
