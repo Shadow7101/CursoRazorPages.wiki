@@ -8,16 +8,16 @@ CD Taste
 dotnet new sln --name Taste
 MD 01-FrontEnd
 CD 01-FrontEnd
-dotnet new webapp -o Taste.Web --auth Individual
+dotnet new webapp -o Taste.Web --auth Individual --framework netcoreapp3.1
 CD ..
 MD 02-Business
 CD 02-Business
-dotnet new classlib -o Taste.Domain
-dotnet new classlib -o Taste.Application
+dotnet new classlib -o Taste.Domain --framework netcoreapp3.1
+dotnet new classlib -o Taste.Application --framework netcoreapp3.1
 CD ..
 MD 03-Infrastructure
 CD 03-Infrastructure
-dotnet new classlib -o Taste.DataAccess
+dotnet new classlib -o Taste.DataAccess --framework netcoreapp3.1
 CD ..
 del .\02-Business\Taste.Application\Class1.cs
 del .\02-Business\Taste.Domain\Class1.cs
